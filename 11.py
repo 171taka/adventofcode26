@@ -71,7 +71,6 @@ def day11(content, p1):
                             next_queue.append((l2, h))
             if next_queue:
                 next_queue.sort()
-                print(next_queue)
                 final_queue = [next_queue[0]]
                 for lc, hc in next_queue[1:]:
                     prev_lc, prev_hc = final_queue[-1]
